@@ -1,4 +1,6 @@
-# Email Sender App
+# Note : This is an AI generated code. User still learning basic.
+## This small project target is to gain some experience in python, backend and networking
+### Email Sender App
 
 A full-stack desktop email sender built with **Flet** (frontend) + **FastAPI** (backend).
 
